@@ -161,6 +161,11 @@ export default function CurrentWeather({ location }) {
             className="dp-input"
             calendarClassName="dp-calendar"
             wrapperClassName="dp-wrapper"
+            popperProps={{ strategy: 'fixed' }}
+            popperModifiers={[
+              { name: 'preventOverflow', options: { boundary: 'viewport' } },
+              { name: 'offset', options: { offset: [0, 8] } },
+            ]}
           />
         </motion.div>
       </div>

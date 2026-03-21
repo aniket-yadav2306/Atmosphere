@@ -20,7 +20,7 @@
 /* Hero */
 .cw-hero {
   position: relative;
-  z-index: 2;
+  z-index: 10;
   max-width: 1400px;
   margin: 0 auto;
   padding: 48px 24px 32px;
@@ -101,6 +101,19 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
+  position: relative;
+  z-index: 200;
+}
+
+/* Ensure the popper (floating calendar) always renders on top of all cards */
+.react-datepicker-popper {
+  z-index: 9999 !important;
+}
+
+.react-datepicker-wrapper,
+.dp-wrapper {
+  z-index: 9999 !important;
+  position: relative;
 }
 
 .dp-label {
