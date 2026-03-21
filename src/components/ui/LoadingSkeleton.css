@@ -1,0 +1,88 @@
+.skeleton-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sk-label {
+  height: 12px;
+  width: 60%;
+  border-radius: 6px;
+}
+
+.sk-value {
+  height: 32px;
+  width: 40%;
+  border-radius: 8px;
+}
+
+.sk-sub {
+  height: 10px;
+  width: 70%;
+  border-radius: 6px;
+}
+
+.skeleton-chart {
+  padding: 20px;
+}
+
+.sk-title {
+  height: 14px;
+  width: 30%;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.sk-chart-body {
+  height: 200px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Spinner */
+.loading-spinner-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 20px;
+}
+
+.spinner {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner-ring {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: var(--accent-cyan);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinner-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 12px var(--accent-cyan);
+}
+
+.loading-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}

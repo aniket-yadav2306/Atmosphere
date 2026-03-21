@@ -1,0 +1,28 @@
+.hist-chart {
+  padding: 20px;
+  overflow: hidden;
+}
+
+.hist-chart .chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.hist-chart .chart-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.hist-chart .chart-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  cursor: grab;
+  padding-bottom: 4px;
+}
+
+.hist-chart .chart-scroll:active {
+  cursor: grabbing;
+}
